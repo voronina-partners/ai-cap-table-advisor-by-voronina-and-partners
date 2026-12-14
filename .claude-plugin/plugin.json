@@ -1,0 +1,13 @@
+{
+  "name": "ai-cap-table-advisor-by-voronina-and-partners",
+  "displayName": "AI Cap Table Advisor by Voronina & Partners",
+  "version": "1.0.0",
+  "description": "Model the impact of your equity decisions before you commit. A consultation on SAFEs, convertible notes, term sheets, option pools and equity splits, with an Excel model of ownership through Pre-Seed, Seed and Series A in up to three scenarios.",
+  "author": {
+    "name": "Voronina & Partners",
+    "email": "tetiana.eloquens@gmail.com",
+    "url": "https://voronina-partners.github.io"
+  },
+  "homepage": "https://voronina-partners.github.io",
+  "keywords": ["cap table", "fundraising", "SAFE", "convertible notes", "option pool", "dilution", "startup equity"]
+}
